@@ -5,7 +5,7 @@ ders saati çizelgesi. Uygulama bu dosyayı `data/zil.json` yolunda arıyor; dos
 eksikse veya bozuksa uygulama sürekli "DERS SAATİ DIŞI" durumuna düşer ve
 yoklama kaydedilemez.
 
-2026-09-14: 11-A tahtasında (192.168.23.228) bu dosya eksikti — 1. ve 2. ders
+2026-09-14: 11-A tahtasında bu dosya eksikti — 1. ve 2. ders
 için yoklama alınamadı. Diğer tahtalardan (233 vb.) alınan çalışan kopya
 buraya yedeklendi, aynı zamanda 11-A'ya da kopyalandı.
 
