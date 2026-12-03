@@ -16,6 +16,19 @@ Akıllı Tahtalar İçin Dokunmatik Yoklama, Zil Çizelgesi ve Merkezi Yönetim 
 
 Bu proje; Şehit Murat Ustaoğlu Anadolu Lisesi akıllı tahtalarında (Pardus ETAP) çalışan dokunmatik sınıf yoklama istemcisini, dinamik ders/zil saatleri senkronizasyonunu (`zil.json`), merkezi web yönetim panosunu ve uzaktan tahta denetim mekanizmalarını içeren okul operasyon altyapısıdır.
 
+<table>
+  <tr>
+    <td><img src="docs/ekranlar/tahta-yoklama.png" alt="Touch attendance screen on the smart board" /></td>
+    <td><img src="docs/ekranlar/pano-ders-izgarasi.png" alt="Dashboard lesson grid" /></td>
+  </tr>
+  <tr>
+    <td><img src="docs/ekranlar/pano-bugun.png" alt="Dashboard daily summary" /></td>
+    <td><img src="docs/ekranlar/pano-rapor.png" alt="Dashboard absence report" /></td>
+  </tr>
+</table>
+
+*Screenshots use fictitious demo data only: the touch attendance client (top left) and the web dashboard's lesson grid, daily summary and absence report.*
+
 > **Smart Board Attendance & Management:** Interactive touch-screen attendance interface for Pardus ETAP interactive displays, automated bell schedule synchronization (`zil.json`), centralized administrative dashboard, and remote board management with emergency siren/announcement broadcasting.
 
 ---
